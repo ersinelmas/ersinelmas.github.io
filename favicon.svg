@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    .bg { fill: #0c0e0c; stroke: #22c55e; }
+    .letter { fill: #ffffff; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; stroke: #15803d; }
+      .letter { fill: #090b09; }
+    }
+  </style>
+  <rect class="bg" x="2" y="2" width="60" height="60" rx="14" stroke-width="2.5"/>
+  <path class="letter" d="M15 19 H29 V24 H20 V29.5 H27 V34.5 H20 V40 H29 V45 H15 Z"/>
+  <path class="letter" d="M35 19 H49 V24 H40 V29.5 H47 V34.5 H40 V40 H49 V45 H35 Z"/>
+</svg>

@@ -1,0 +1,404 @@
+{
+  "tr": {
+    "meta": {
+      "title": "Ersin Elmas | Yazılım Geliştirici",
+      "description": "Bilgisayar mühendisi ve yazılım geliştirici. Java, Spring Boot, .NET ve React ile finans ve kurumsal B2B web uygulamaları geliştiriyorum.",
+      "ogTitle": "Ersin Elmas | Yazılım Geliştirici",
+      "ogDescription": "Java, Spring Boot, .NET ve React ile kurumsal yazılım ve finans uygulamaları geliştiren bilgisayar mühendisi."
+    },
+    "a11y": {
+      "skipLink": "İçeriğe geç",
+      "navLabel": "Ana menü",
+      "menuToggle": "Menüyü aç/kapat",
+      "switchToLight": "Açık temaya geç",
+      "switchToDark": "Koyu temaya geç",
+      "switchLang": "İngilizceye geç"
+    },
+    "nav": {
+      "home": "Ana Sayfa",
+      "about": "Hakkımda",
+      "skills": "Yetenekler",
+      "experience": "Deneyim",
+      "projects": "Projeler",
+      "education": "Eğitim",
+      "certificates": "Sertifikalar",
+      "contact": "İletişim"
+    },
+    "subtitles": {
+      "about": "Kısa özet",
+      "skills": "Kullandığım teknolojiler",
+      "experience": "İş geçmişi",
+      "projects": "Geliştirdiğim uygulamalar",
+      "education": "Üniversite",
+      "certificates": "Eğitim ve programlar",
+      "contact": "Doğrudan ulaşın"
+    },
+    "hero": {
+      "eyebrow": "Bilgisayar Mühendisi · Yazılım Geliştirici",
+      "title": "Merhaba, ben Ersin Elmas.",
+      "subtitle": "Java, Spring Boot ve .NET ile kurumsal yazılımlar ve finans uygulamaları geliştiriyorum. Arayüz tarafında React ve TypeScript kullanıyorum.",
+      "actions": {
+        "contact": "İletişime geç",
+        "github": "GitHub",
+        "linkedin": "LinkedIn"
+      },
+      "profile": {
+        "heading": "Profil",
+        "name": "Ersin Elmas",
+        "badge": "İş fırsatlarına açık",
+        "focusLabel": "Çalıştığım Alanlar",
+        "focusItems": ["Java / Spring Boot", ".NET", "React / TypeScript", "Docker & Kafka"],
+        "liveCta": "2 Canlı Uygulamayı Gör"
+      }
+    },
+    "about": {
+      "title": "Hakkımda",
+      "description": "FinTech ve kurumsal B2B projelerinde backend ağırlıklı olarak full-stack yazılım geliştiriyorum. Ağırlıklı olarak Java, Spring Boot ve .NET ekosistemlerinde çalışıyor; arayüz tarafında React ve TypeScript kullanıyorum. Veri tutarlılığı, servisler arası iletişim ve test edilebilir kod yazmak önceliklerim arasında. Yeni sistemlere ve farklı teknoloji yığınlarına hızlıca adapte olup iş süreçlerine doğrudan katkı sağlamaya odaklanıyorum.",
+      "details": {
+        "location": "Çanakkale, Türkiye",
+        "email": "ersinelmas17@gmail.com"
+      }
+    },
+    "skills": {
+      "title": "Yetenekler",
+      "categories": [
+        {
+          "name": "Backend",
+          "items": ["Java", "Spring Boot", ".NET 8", "RESTful API", "Microservices", "Event-Driven Architecture", "JWT", "Resilience4j", "JUnit / xUnit"]
+        },
+        {
+          "name": "Frontend",
+          "items": ["React", "TypeScript", "JavaScript", "HTML & CSS", "Vite", "MUI"]
+        },
+        {
+          "name": "Veritabanı & Altyapı",
+          "items": ["PostgreSQL", "MSSQL", "Redis", "Elasticsearch", "Kafka", "Docker", "Flyway", "Git", "GitHub Actions", "SonarQube", "Swagger", "Cloudflare", "Oracle Cloud (OCI)"]
+        }
+      ]
+    },
+    "experience": {
+      "title": "Deneyim",
+      "entries": [
+        {
+          "role": "Yazılım Geliştirme Uzman Yardımcısı",
+          "company": "ATP Tradesoft",
+          "period": "Tem 2024 - Nis 2025",
+          "location": "İstanbul, Türkiye",
+          "highlights": [
+            "Aracı kurumlar için geliştirilen, BIST işlem hacminin yaklaşık %51'ini yöneten ve 38 kurumsal müşteriye hizmet veren .NET tabanlı N-Tier sanal şube uygulamasının full-stack geliştirme ve bakım süreçlerinde görev aldım.",
+            "Çekirdek finansal sistemlerden gelen verileri işleyen dahili kütüphaneleri ve temel modülleri web katmanına entegre ettim.",
+            "Kritik iş fonksiyonlarında belirli zaman aralığındaki istek sayısını sınırlandıran oturum tabanlı rate limiting mekanizmasını geliştirdim.",
+            "Yeni uluslararası müşteri kurulumu kapsamında platformun İngilizce ve Azerbaycanca dil desteğini tamamladım."
+          ]
+        },
+        {
+          "role": "Yazılım Mühendisliği Stajyeri",
+          "company": "Yapı Kredi Teknoloji",
+          "period": "Haz 2022 - Ağu 2023",
+          "location": "Uzaktan",
+          "highlights": [
+            "Java ve Spring Framework kullanılarak yürütülen kurumsal bankacılık backend geliştirme süreçlerine katkı sağladım.",
+            "Monolitten mikroservislere geçiş sürecinde yeni servis modülleri için JUnit birim testleri yazarak SonarQube test kapsamını %80'in üzerine çıkardım.",
+            "Agile çalışma düzeninde Git ve Jira kullanarak ekip içi geliştirme süreçlerinde yer aldım."
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projeler",
+      "labels": {
+        "live": "Canlı",
+        "demo": "Canlı Demo",
+        "repo": "GitHub"
+      },
+      "items": [
+        {
+          "name": "RisenCore",
+          "tagline": "Kişisel Takip ve Üretkenlik Uygulaması",
+          "description": "Görev, alışkanlık, bütçe ve günlük rutin takibini tek yerde toplayan web uygulaması. E-posta istemeden çalışır ve tek tıkla 24 saatlik örnek hesapla denenebilir.",
+          "highlights": [
+            "Tek tıkla 14 günlük örnek veriyle açılan demo modu, rumuzla kayıt, JSON dışa aktarma ve kalıcı hesap silme.",
+            "Dış API kullanmadan sunucu tarafında haftalık özet, alışkanlık serisi ve bütçe değişimi hesaplayan analiz yapısı.",
+            "Java ile IP bazlı rate limiting, kullanıcı kotaları, Flyway veritabanı geçişleri ve TR/EN dil desteği. Cloudflare Pages ve OCI Docker (Caddy) üzerinde yayında."
+          ],
+          "tech": ["Java 17", "Spring Boot 3", "React 19", "PostgreSQL 15", "Flyway", "Docker", "Cloudflare Pages", "OCI"],
+          "links": {
+            "repo": "https://github.com/ersinelmas/RisenCore",
+            "demo": "https://risencore.ersinelmas.com"
+          }
+        },
+        {
+          "name": "Survey App",
+          "tagline": "Anket Oluşturma ve Raporlama Uygulaması",
+          "description": "Kullanıcıların kendi anket, soru ve cevap şablonlarını yönetebildiği, hem atanan kişilerin hem de herkese açık linkle üyeliksiz katılımcıların doldurabildiği web uygulaması.",
+          "highlights": [
+            ".NET 8 ve Clean Architecture ile geliştirildi. Tekli, çoktan seçmeli ve açık uçlu sorular, canlı özet ekranı ve CSV/JSON dışa aktarma içerir.",
+            "15 dakikalık JWT access token, SHA-256 ile saklanan HttpOnly refresh token yenileme mekanizması, hatalı giriş kilidi ve endpoint bazlı rate limiting.",
+            "Yasal onay kaydı, kullanıcı kotaları ve GitHub Actions üzerinden Cloudflare Workers ile OCI Docker (Caddy) ortamına otomatik dağıtım."
+          ],
+          "tech": [".NET 8", "Clean Architecture", "React 19", "TypeScript", "MUI", "PostgreSQL 16", "Docker", "Cloudflare Workers"],
+          "links": {
+            "repo": "https://github.com/ersinelmas/survey-app",
+            "demo": "https://surveyapp.ersinelmas.com"
+          }
+        },
+        {
+          "name": "Distributed Banking System",
+          "tagline": "Olay Tabanlı Mikroservis Bankacılık Sistemi",
+          "description": "Müşteri, hesap ve işlem servislerinin Kafka üzerinden asenkron haberleştiği mikroservis tabanlı bankacılık uygulaması.",
+          "highlights": [
+            "Para transferlerinde veri tutarlılığı için Pessimistic Locking, servis dayanıklılığı için Resilience4j kullanıldı.",
+            "Sık erişilen veriler Redis ile önbelleklendi, tam metin arama için Elasticsearch eklendi ve tüm sistem Docker Compose ile ayağa kaldırıldı."
+          ],
+          "tech": ["Java", "Spring Boot", "Kafka", "Redis", "Elasticsearch", "PostgreSQL", "Resilience4j", "Docker"],
+          "links": {
+            "repo": "https://github.com/ersinelmas/distributed-banking-system",
+            "demo": null
+          }
+        },
+        {
+          "name": "Mikroservis Tabanlı CRM",
+          "tagline": "Turkcell GYGY Bootcamp Projesi",
+          "description": "Kimlik doğrulama, müşteri ve sipariş servislerinden oluşan, Docker ile çalışan mikroservis tabanlı CRM uygulaması.",
+          "highlights": [
+            "DTO yapısı ve MapStruct kullanılarak servisler arası veri izolasyonu sağlandı."
+          ],
+          "tech": ["Java", "Spring Boot", "PostgreSQL", "Docker", "Microservices"],
+          "links": {
+            "repo": "https://github.com/ersinelmas/Turkcell-CRM",
+            "demo": null
+          }
+        }
+      ]
+    },
+    "education": {
+      "title": "Eğitim",
+      "entries": [
+        {
+          "institution": "Ege Üniversitesi",
+          "degree": "Bilgisayar Mühendisliği (Lisans)",
+          "period": "Ağu 2019 - Tem 2023",
+          "location": "İzmir, Türkiye",
+          "details": "Not Ortalaması: 3.70 / 4.00 · Yüksek Onur · Tez: Makine Öğrenmesi ile Borsa Endeksi Hareketlerinin Analizi"
+        }
+      ]
+    },
+    "certificates": {
+      "title": "Sertifikalar",
+      "items": [
+        "GYGY 3.0 Java Programlama Eğitimi (Turkcell)",
+        "McKinsey Forward Program (McKinsey & Company)",
+        "Introduction to Generative AI with AWS (Udacity)",
+        "Introduction to Data Analytics (IBM)"
+      ]
+    },
+    "contact": {
+      "title": "İletişim",
+      "headline": "İletişime geçin",
+      "description": "İş fırsatları, projeler veya teknik konular için e-posta üzerinden ulaşabilirsiniz.",
+      "emailLabel": "E-posta gönder",
+      "location": "Çanakkale, Türkiye"
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Ersin Elmas | Software Developer",
+      "description": "Computer engineer and software developer working with Java, Spring Boot, .NET, and React on FinTech and enterprise B2B applications.",
+      "ogTitle": "Ersin Elmas | Software Developer",
+      "ogDescription": "Computer engineer building enterprise software and financial applications with Java, Spring Boot, .NET, and React."
+    },
+    "a11y": {
+      "skipLink": "Skip to content",
+      "navLabel": "Primary",
+      "menuToggle": "Toggle navigation menu",
+      "switchToLight": "Switch to light theme",
+      "switchToDark": "Switch to dark theme",
+      "switchLang": "Switch to Turkish"
+    },
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "skills": "Skills",
+      "experience": "Experience",
+      "projects": "Projects",
+      "education": "Education",
+      "certificates": "Certificates",
+      "contact": "Contact"
+    },
+    "subtitles": {
+      "about": "Overview",
+      "skills": "Technologies I work with",
+      "experience": "Work history",
+      "projects": "Things I've built",
+      "education": "University",
+      "certificates": "Training & programs",
+      "contact": "Reach out directly"
+    },
+    "hero": {
+      "eyebrow": "Computer Engineer · Software Developer",
+      "title": "Hi, I'm Ersin Elmas.",
+      "subtitle": "I build enterprise software and financial applications with Java, Spring Boot, and .NET, and pair them with React and TypeScript on the frontend.",
+      "actions": {
+        "contact": "Get in touch",
+        "github": "GitHub",
+        "linkedin": "LinkedIn"
+      },
+      "profile": {
+        "heading": "Profile",
+        "name": "Ersin Elmas",
+        "badge": "Open to opportunities",
+        "focusLabel": "Focus Areas",
+        "focusItems": ["Java / Spring Boot", ".NET", "React / TypeScript", "Docker & Kafka"],
+        "liveCta": "View 2 Live Apps"
+      }
+    },
+    "about": {
+      "title": "About",
+      "description": "I am a computer engineer working across the stack with a focus on backend development in FinTech and enterprise B2B projects. Most of my work is in Java, Spring Boot, and .NET, alongside React and TypeScript on the frontend. I care about data integrity, clean service boundaries, and well-tested code, and I enjoy picking up new stacks quickly to solve practical business problems.",
+      "details": {
+        "location": "Çanakkale, Türkiye",
+        "email": "ersinelmas17@gmail.com"
+      }
+    },
+    "skills": {
+      "title": "Skills",
+      "categories": [
+        {
+          "name": "Backend",
+          "items": ["Java", "Spring Boot", ".NET 8", "RESTful API", "Microservices", "Event-Driven Architecture", "JWT", "Resilience4j", "JUnit / xUnit"]
+        },
+        {
+          "name": "Frontend",
+          "items": ["React", "TypeScript", "JavaScript", "HTML & CSS", "Vite", "MUI"]
+        },
+        {
+          "name": "Databases & Infrastructure",
+          "items": ["PostgreSQL", "MSSQL", "Redis", "Elasticsearch", "Kafka", "Docker", "Flyway", "Git", "GitHub Actions", "SonarQube", "Swagger", "Cloudflare", "Oracle Cloud (OCI)"]
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experience",
+      "entries": [
+        {
+          "role": "Associate Software Development Specialist",
+          "company": "ATP Tradesoft",
+          "period": "Jul 2024 - Apr 2025",
+          "location": "Istanbul, Türkiye",
+          "highlights": [
+            "Worked on full-stack development and maintenance of a .NET N-Tier virtual branch platform for brokerage firms, serving 38 corporate clients and handling around 51% of BIST trading volume.",
+            "Integrated internal libraries and core modules that process financial data from core systems into the web layer.",
+            "Built a session-based rate-limiting mechanism to restrict requests per time window on critical business functions.",
+            "Completed English and Azerbaijani localization for the platform to support a new international client."
+          ]
+        },
+        {
+          "role": "Software Engineering Intern",
+          "company": "Yapı Kredi Teknoloji",
+          "period": "Jun 2022 - Aug 2023",
+          "location": "Remote",
+          "highlights": [
+            "Contributed to enterprise banking backend development using Java and the Spring Framework.",
+            "Wrote JUnit unit tests for new service modules during a monolith-to-microservices migration, raising SonarQube test coverage above 80%.",
+            "Worked in an Agile team environment using Git and Jira."
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "labels": {
+        "live": "Live",
+        "demo": "Live Demo",
+        "repo": "GitHub"
+      },
+      "items": [
+        {
+          "name": "RisenCore",
+          "tagline": "Personal Tracking & Productivity App",
+          "description": "A web app that brings tasks, habits, budgeting, and daily routines into one place. It works without collecting personal email addresses and includes a 1-click 24-hour demo.",
+          "highlights": [
+            "1-click isolated demo pre-loaded with 14 days of sample data, alias-based accounts, JSON export, and permanent account deletion.",
+            "Server-side weekly summaries, habit streaks, and budget tracking with no external API dependencies.",
+            "IP-based rate limiting in Java, per-user quotas, Flyway database migrations, and English/Turkish UI. Deployed on Cloudflare Pages and OCI Docker (Caddy)."
+          ],
+          "tech": ["Java 17", "Spring Boot 3", "React 19", "PostgreSQL 15", "Flyway", "Docker", "Cloudflare Pages", "OCI"],
+          "links": {
+            "repo": "https://github.com/ersinelmas/RisenCore",
+            "demo": "https://risencore.ersinelmas.com"
+          }
+        },
+        {
+          "name": "Survey App",
+          "tagline": "Survey & Reporting Web Application",
+          "description": "A web application where users manage their own surveys, questions, and answer templates. Supports both assigned users and public links without requiring sign-up.",
+          "highlights": [
+            "Built with .NET 8 and Clean Architecture. Includes single-choice, multiple-choice, and open-text questions, a live summary view, and CSV/JSON export.",
+            "15-minute in-memory JWT access tokens, SHA-256 hashed HttpOnly refresh token rotation with reuse detection, login lockout, and endpoint rate limiting.",
+            "Consent tracking, per-user quotas, and automated GitHub Actions deployment to Cloudflare Workers and OCI Docker (Caddy)."
+          ],
+          "tech": [".NET 8", "Clean Architecture", "React 19", "TypeScript", "MUI", "PostgreSQL 16", "Docker", "Cloudflare Workers"],
+          "links": {
+            "repo": "https://github.com/ersinelmas/survey-app",
+            "demo": "https://surveyapp.ersinelmas.com"
+          }
+        },
+        {
+          "name": "Distributed Banking System",
+          "tagline": "Event-Driven Microservices Banking System",
+          "description": "A microservices banking application where customer, account, and transaction services communicate asynchronously through Kafka.",
+          "highlights": [
+            "Used Pessimistic Locking for data consistency in fund transfers and Resilience4j for fault tolerance.",
+            "Added Redis caching for frequently accessed data, Elasticsearch for full-text search, and Docker Compose for local orchestration."
+          ],
+          "tech": ["Java", "Spring Boot", "Kafka", "Redis", "Elasticsearch", "PostgreSQL", "Resilience4j", "Docker"],
+          "links": {
+            "repo": "https://github.com/ersinelmas/distributed-banking-system",
+            "demo": null
+          }
+        },
+        {
+          "name": "Microservices-Based CRM",
+          "tagline": "Turkcell GYGY Bootcamp Project",
+          "description": "A Dockerized CRM application built with separate authentication, customer, and order microservices.",
+          "highlights": [
+            "Enforced service isolation using DTOs and MapStruct."
+          ],
+          "tech": ["Java", "Spring Boot", "PostgreSQL", "Docker", "Microservices"],
+          "links": {
+            "repo": "https://github.com/ersinelmas/Turkcell-CRM",
+            "demo": null
+          }
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "entries": [
+        {
+          "institution": "Ege University",
+          "degree": "B.Sc. in Computer Engineering",
+          "period": "Aug 2019 - Jul 2023",
+          "location": "Izmir, Türkiye",
+          "details": "GPA: 3.70 / 4.00 · High Honors · Thesis: Analysis of Stock Market Index Movements Using Machine Learning"
+        }
+      ]
+    },
+    "certificates": {
+      "title": "Certificates",
+      "items": [
+        "GYGY 3.0 Java Programming Training (Turkcell)",
+        "McKinsey Forward Program (McKinsey & Company)",
+        "Introduction to Generative AI with AWS (Udacity)",
+        "Introduction to Data Analytics (IBM)"
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "headline": "Get in touch",
+      "description": "Feel free to email me about job opportunities, projects, or anything technical.",
+      "emailLabel": "Send an email",
+      "location": "Çanakkale, Türkiye"
+    }
+  }
+}
